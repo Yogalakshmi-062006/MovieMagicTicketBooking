@@ -15,7 +15,7 @@ app.secret_key = "moviemagic_secret"
 # -----------------------------
 USE_MOCK_DB = False
 
-AWS_REGION = os.getenv(us-east-1)
+AWS_REGION = os.getenv("us-east-1")
 AWS_ACCESS_KEY_ID = os.getenv("AWS_ACCESS_KEY_ID")
 AWS_SECRET_ACCESS_KEY = os.getenv("AWS_SECRET_ACCESS_KEY")
 
